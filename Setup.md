@@ -2,7 +2,7 @@
 This next part will assume you have a [PolygonDB](https://github.com/JewishLewish/PolygonDB) server ready
 # Step 1: Install npm package
 ```
-npm i ployconjs
+npm i polyconjs
 ```
 # Step 2: Connect to PolygonDB
 ```js
