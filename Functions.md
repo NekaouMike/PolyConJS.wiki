@@ -4,6 +4,12 @@ Checks for the DB to be open. Recommended to use it so that you don't preemptive
 console.log(await db.open);
 ```
 ***
+# Close
+Closes the DB connection
+```js
+db.close()
+```
+***
 # Record
 Records data into the database. this has 4 parameters <br/>
 * Table <string>
